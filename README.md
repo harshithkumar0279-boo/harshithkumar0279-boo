@@ -12,4 +12,4 @@
 - 📊 CDS Analytics Views
 
 ## 📫 Connect
-- [LinkedIn]: (https://www.linkedin.com/in/harshith-kumar-1324131b4)
+- [LinkedIn](https://www.linkedin.com/in/harshith-kumar-1324131b4)
